@@ -160,19 +160,20 @@ TCP/IP, firewalls, VPNs, IDS/IPS
 ---
 ## Certifications
 
+- Python Certified Associate Programmer (PCAP)
 - AWS Certified Cloud Practitioner
 - CompTIA Security+
 - CompTIA Network+
 - Oracle Certified Associate, Java SE 7 Programmer
-- Currently pursuing Certified Associate Python Programmer certification (PCAP)
 
 ---
+<!--
 ### GitHub Activity Summary
 ![Profile Details](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MichaelMcKibbin&theme=github_dark)
 
 ![GitHub Stats](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=MichaelMcKibbin&theme=github_dark)
 ![Productive Time](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MichaelMcKibbin&theme=github_dark&utcOffset=0)
-
+-->
 
 <!--
 **MichaelMcKibbin/MichaelMcKibbin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on my GitHub profile.
